@@ -1,0 +1,6 @@
+#Sun, 21 Dec 2025 19:47:24 +0800
+
+info.app.version=0.1
+info.app.name=kafka-producer
+grails.env=development
+info.app.grailsVersion=3.3.16
